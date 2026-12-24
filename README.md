@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./ancestral-banner.png" width="100%" alt="Karabo Ancestral Developer Banner">
+  <img src="https://raw.githubusercontent.com/Vheteran/Vheteran/main/ancestral-banner.png" width="100%" alt="Karabo Ancestral Developer Banner">
 </p>
 
 # Hey, I'm Karabo 👋
